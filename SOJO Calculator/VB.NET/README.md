@@ -2,7 +2,7 @@
 
 This project is a simple calculator with some extra features developed in VB.NET.
 
-![Screenshot 2026-04-20 051609](https://github.com/sorjoh/SOJO-Portfolio/blob/main/SOJO%20Calculator/VB.NET/Calculator.png)
+![Screenshot 2026-04-20 051609](Calculator.png)
 
 ## Features
 - **Basic Mathematical Operations:** Addition, subtraction, multiplication, and division.
