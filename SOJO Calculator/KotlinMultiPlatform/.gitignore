@@ -1,0 +1,56 @@
+# Gradle / Kotlin build output
+.gradle/
+build/
+**/build/
+!src/**/build/
+.kotlin/
+.klib/
+*.hprof
+
+# IDE files
+.idea/
+*.iml
+captures/
+.externalNativeBuild/
+.cxx/
+
+# Local machine configuration — never commit
+local.properties
+keystore.properties
+iosApp/Configuration/Config.local.xcconfig
+
+# Signing material
+*.jks
+*.keystore
+
+# Generated web/bundle output
+kotlin-js-store/
+kotlin-js-store-*
+bundles/
+/builds/
+
+# Local session/handover notes, not part of the published project
+/SESSION_NOTES.md
+
+# OS junk
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# JVM crash logs
+hs_err_pid*
+replay_pid*
+
+# Editor state
+.fleet/
+.history/
+.vscode/*
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+
+# iOS / Xcode
+iosApp/Pods/
+xcuserdata/
+**/xcshareddata/WorkspaceSettings.xcsettings

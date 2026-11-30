@@ -399,3 +399,6 @@ FodyWeavers.xsd
 
 # JetBrains Rider
 *.sln.iml
+
+# Gradle / Android local configuration (machine-specific, never commit)
+local.properties
