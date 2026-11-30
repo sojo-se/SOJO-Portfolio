@@ -1,6 +1,6 @@
 # SOJO Calculator
 
-This project is a simple calculator with some extra features currently developed in VB.NET, C#.NET and Kotlin.
+This project is a simple calculator with some extra features currently developed in VB.NET, C#.NET, Kotlin and Kotlin Multiplatform.
 
 <p>
 <img src="VB.NET/Calculator.png" alt="Screenshot 2026-04-20 051609">
@@ -21,6 +21,13 @@ Screenshot of the calculator with a more modern developed layout in C#.NET
 <br>
 Screenshot of the calculator with the modern layout and developed for Android in Kotlin
 </p>
+<br>  
+<br>
+<p>
+<img src="KotlinMultiPlatform/docs/screenshots/calculator-light.png" alt="Screenshot of the Kotlin Multiplatform calculator">
+<br>
+Screenshot of the calculator developed with Kotlin Multiplatform for Android, iOS, desktop and the web
+</p>
 <br>
 <br>
 <br>
@@ -28,3 +35,5 @@ Screenshot of the calculator with the modern layout and developed for Android in
 ## Features
 - **Basic Mathematical Operations:** Addition, subtraction, multiplication, and division.
 - **Extra Functions:** Percentage calculation, square and cube root, power, pi, modulus, reciprocal and random number generator.
+
+The Kotlin Multiplatform version has its own [README](KotlinMultiPlatform/README.md) with downloads, screenshots, documentation and diagrams.
