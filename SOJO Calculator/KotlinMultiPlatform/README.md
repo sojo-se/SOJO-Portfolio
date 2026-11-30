@@ -56,9 +56,9 @@ Other platforms can be built from source with `:composeApp:packageDmg`,
 
 | Diagram | Read | Edit | Open in the browser |
 | :--- | :--- | :--- | :--- |
-| Flowchart | [PDF](docs/diagrams/flowchart.pdf) | [.drawio](docs/diagrams/flowchart.drawio) | [diagrams.net](https://app.diagrams.net/?url=https%3A%2F%2Fraw.githubusercontent.com%2Fsojo-se%2FSOJO-Calculator%2Fmaster%2Fdocs%2Fdiagrams%2Fflowchart.drawio) |
-| Sequence diagram | [PDF](docs/diagrams/sequence.pdf) | [.drawio](docs/diagrams/sequence.drawio) | [diagrams.net](https://app.diagrams.net/?url=https%3A%2F%2Fraw.githubusercontent.com%2Fsojo-se%2FSOJO-Calculator%2Fmaster%2Fdocs%2Fdiagrams%2Fsequence.drawio) |
-| UML class diagram | [PDF](docs/diagrams/class-diagram.pdf) | [.drawio](docs/diagrams/class-diagram.drawio) | [diagrams.net](https://app.diagrams.net/?url=https%3A%2F%2Fraw.githubusercontent.com%2Fsojo-se%2FSOJO-Calculator%2Fmaster%2Fdocs%2Fdiagrams%2Fclass-diagram.drawio) |
+| Flowchart | [PDF](docs/diagrams/flowchart.pdf) | [.drawio](docs/diagrams/flowchart.drawio) | [diagrams.net](https://app.diagrams.net/?url=https%3A%2F%2Fraw.githubusercontent.com%2Fsorjoh%2FSOJO-Portfolio%2Fmain%2FSOJO%2520Calculator%2FKotlinMultiPlatform%2Fdocs%2Fdiagrams%2Fflowchart.drawio) |
+| Sequence diagram | [PDF](docs/diagrams/sequence.pdf) | [.drawio](docs/diagrams/sequence.drawio) | [diagrams.net](https://app.diagrams.net/?url=https%3A%2F%2Fraw.githubusercontent.com%2Fsorjoh%2FSOJO-Portfolio%2Fmain%2FSOJO%2520Calculator%2FKotlinMultiPlatform%2Fdocs%2Fdiagrams%2Fsequence.drawio) |
+| UML class diagram | [PDF](docs/diagrams/class-diagram.pdf) | [.drawio](docs/diagrams/class-diagram.drawio) | [diagrams.net](https://app.diagrams.net/?url=https%3A%2F%2Fraw.githubusercontent.com%2Fsorjoh%2FSOJO-Portfolio%2Fmain%2FSOJO%2520Calculator%2FKotlinMultiPlatform%2Fdocs%2Fdiagrams%2Fclass-diagram.drawio) |
 
 The PDFs are static exports for reading. The `.drawio` files stay editable in
 [diagrams.net](https://app.diagrams.net), the draw.io desktop app and the draw.io
