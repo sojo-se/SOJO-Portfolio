@@ -1,1 +1,26 @@
+*.iml
+.gradle
+/local.properties
 /build
+/captures
+.externalNativeBuild
+.cxx
+local.properties
+
+build
+captures
+xcuserdata
+.kotlin
+kotlin-js-store
+.klib
+/.gradle/
+/androidApp/build/
+/build/
+/shared/build/
+/shared/build/classes/kotlin/jvm/main/
+/shared/build/classes/kotlin/wasmJs/main/
+**/build/
+!src/**/build/
+
+# IDE-filer
+.idea/

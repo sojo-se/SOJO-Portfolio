@@ -51,7 +51,7 @@ namespace SOJO_Mini_Calculator
         {
             return op switch {
                 Operator.PLUS => "+",
-                Operator.MINUS => "-",
+                Operator.MINUS => "\u2013", //"-",
                 Operator.MULTIPLY => "×",
                 Operator.DIVIDE => "÷",
                 Operator.NONE => "",
@@ -68,7 +68,7 @@ namespace SOJO_Mini_Calculator
         {
             return key switch {
                 "+" => Operator.PLUS,
-                "−" or "-" => Operator.MINUS,
+                "−" or "-" or "–" or "-" or "\u2013" => Operator.MINUS,
                 "×" or "*" or "x" or "X" => Operator.MULTIPLY,
                 "÷" or "/" => Operator.DIVIDE,
                 _ => Operator.NONE

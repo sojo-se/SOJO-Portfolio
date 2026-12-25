@@ -18,7 +18,7 @@
             Case Operators.PLUS
                 sign = "+"
             Case Operators.MINUS
-                sign = "-"
+                sign = "–"
             Case Operators.MULTIPLY
                 sign = "×"
             Case Operators.DIVIDE
@@ -36,7 +36,7 @@
         Select Case key
             Case "+"
                 operation = Calculator.Operators.PLUS
-            Case "−", "-"
+            Case "−", "-", "–"
                 operation = Calculator.Operators.MINUS
             Case "×", "*", "x", "X"
                 operation = Calculator.Operators.MULTIPLY

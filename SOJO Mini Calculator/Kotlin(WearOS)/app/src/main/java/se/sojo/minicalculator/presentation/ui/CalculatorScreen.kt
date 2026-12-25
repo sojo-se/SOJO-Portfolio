@@ -71,23 +71,23 @@ fun CalculatorScreen(
     val displayTextColor = MaterialTheme.colorScheme.onBackground
     val displayTextFontSize = when (width) {
         in 0..401 -> 22.sp
-        else -> 24.sp
+        else -> 26.sp
     }
 
     // Number background, text colors and font size
     val numberBackgroundColor = MaterialTheme.colorScheme.primary
     val numberTextColor = MaterialTheme.colorScheme.onPrimary
     val numberTextFontSize = when (width) {
-        in 0..401 -> 20.sp
-        else -> 24.sp
+        in 0..401 -> 14.sp
+        else -> 18.sp
     }
 
     // Function background, text colors and font size
     val functionBackgroundColor = MaterialTheme.colorScheme.secondary
     val functionTextColor = MaterialTheme.colorScheme.onSecondary
     val functionTextFontSize = when (width) {
-        in 0..401 -> 16.sp
-        else -> 20.sp
+        in 0..401 -> 14.sp
+        else -> 18 .sp
     }
 
     // Size of the rounded corner for buttons

@@ -526,7 +526,7 @@ namespace SOJO_Mini_Calculator
         private void DisplayOutput(string output = "0")
         {
             // Display the output
-            Display.Text = output;
+            Display.Text = output.Replace("-", "\u2013");
 
             // Unfocus the keys
             Display.Select();

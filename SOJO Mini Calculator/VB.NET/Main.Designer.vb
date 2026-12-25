@@ -46,7 +46,7 @@ Partial Class Main
         'Zero
         '
         Me.Zero.BackColor = System.Drawing.Color.Black
-        Me.Zero.Font = New System.Drawing.Font("MS PGothic", 27.75!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        Me.Zero.Font = New System.Drawing.Font("Noto Sans Armenian", 24.0!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
         Me.Zero.ForeColor = System.Drawing.Color.White
         Me.Zero.Location = New System.Drawing.Point(8, 248)
         Me.Zero.Name = "Zero"
@@ -60,7 +60,7 @@ Partial Class Main
         'Dot
         '
         Me.Dot.BackColor = System.Drawing.Color.Gainsboro
-        Me.Dot.Font = New System.Drawing.Font("MS PGothic", 21.75!, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        Me.Dot.Font = New System.Drawing.Font("Noto Sans Armenian", 21.75!, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
         Me.Dot.ForeColor = System.Drawing.Color.Black
         Me.Dot.Location = New System.Drawing.Point(68, 248)
         Me.Dot.Name = "Dot"
@@ -74,7 +74,7 @@ Partial Class Main
         'Equal
         '
         Me.Equal.BackColor = System.Drawing.Color.Gainsboro
-        Me.Equal.Font = New System.Drawing.Font("MS PGothic", 21.75!, System.Drawing.FontStyle.Bold)
+        Me.Equal.Font = New System.Drawing.Font("Noto Sans Armenian", 21.75!, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
         Me.Equal.ForeColor = System.Drawing.Color.Black
         Me.Equal.Location = New System.Drawing.Point(128, 248)
         Me.Equal.Name = "Equal"
@@ -88,7 +88,7 @@ Partial Class Main
         'Plus
         '
         Me.Plus.BackColor = System.Drawing.Color.Gainsboro
-        Me.Plus.Font = New System.Drawing.Font("MS PGothic", 21.75!, System.Drawing.FontStyle.Bold)
+        Me.Plus.Font = New System.Drawing.Font("Noto Sans Armenian", 21.75!, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
         Me.Plus.ForeColor = System.Drawing.Color.Black
         Me.Plus.Location = New System.Drawing.Point(188, 188)
         Me.Plus.Name = "Plus"
@@ -102,7 +102,7 @@ Partial Class Main
         'One
         '
         Me.One.BackColor = System.Drawing.Color.Black
-        Me.One.Font = New System.Drawing.Font("MS PGothic", 27.75!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        Me.One.Font = New System.Drawing.Font("Noto Sans Armenian", 24.0!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
         Me.One.ForeColor = System.Drawing.Color.White
         Me.One.Location = New System.Drawing.Point(8, 188)
         Me.One.Name = "One"
@@ -116,7 +116,7 @@ Partial Class Main
         'Two
         '
         Me.Two.BackColor = System.Drawing.Color.Black
-        Me.Two.Font = New System.Drawing.Font("MS PGothic", 27.75!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        Me.Two.Font = New System.Drawing.Font("Noto Sans Armenian", 24.0!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
         Me.Two.ForeColor = System.Drawing.Color.White
         Me.Two.Location = New System.Drawing.Point(68, 188)
         Me.Two.Name = "Two"
@@ -130,7 +130,7 @@ Partial Class Main
         'Three
         '
         Me.Three.BackColor = System.Drawing.Color.Black
-        Me.Three.Font = New System.Drawing.Font("MS PGothic", 27.75!)
+        Me.Three.Font = New System.Drawing.Font("Noto Sans Armenian", 24.0!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
         Me.Three.ForeColor = System.Drawing.Color.White
         Me.Three.Location = New System.Drawing.Point(128, 188)
         Me.Three.Name = "Three"
@@ -144,7 +144,7 @@ Partial Class Main
         'Minus
         '
         Me.Minus.BackColor = System.Drawing.Color.Gainsboro
-        Me.Minus.Font = New System.Drawing.Font("MS PGothic", 21.75!, System.Drawing.FontStyle.Bold)
+        Me.Minus.Font = New System.Drawing.Font("Noto Sans Armenian", 21.75!, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
         Me.Minus.ForeColor = System.Drawing.Color.Black
         Me.Minus.Location = New System.Drawing.Point(188, 248)
         Me.Minus.Name = "Minus"
@@ -152,13 +152,13 @@ Partial Class Main
         Me.Minus.Size = New System.Drawing.Size(54, 54)
         Me.Minus.TabIndex = 12
         Me.Minus.Tag = "Function"
-        Me.Minus.Text = "-"
+        Me.Minus.Text = "–"
         Me.Minus.UseVisualStyleBackColor = False
         '
         'Four
         '
         Me.Four.BackColor = System.Drawing.Color.Black
-        Me.Four.Font = New System.Drawing.Font("MS PGothic", 27.75!)
+        Me.Four.Font = New System.Drawing.Font("Noto Sans Armenian", 24.0!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
         Me.Four.ForeColor = System.Drawing.Color.White
         Me.Four.Location = New System.Drawing.Point(8, 129)
         Me.Four.Name = "Four"
@@ -172,7 +172,7 @@ Partial Class Main
         'Five
         '
         Me.Five.BackColor = System.Drawing.Color.Black
-        Me.Five.Font = New System.Drawing.Font("MS PGothic", 27.75!)
+        Me.Five.Font = New System.Drawing.Font("Noto Sans Armenian", 24.0!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
         Me.Five.ForeColor = System.Drawing.Color.White
         Me.Five.Location = New System.Drawing.Point(68, 129)
         Me.Five.Name = "Five"
@@ -186,7 +186,7 @@ Partial Class Main
         'Six
         '
         Me.Six.BackColor = System.Drawing.Color.Black
-        Me.Six.Font = New System.Drawing.Font("MS PGothic", 27.75!)
+        Me.Six.Font = New System.Drawing.Font("Noto Sans Armenian", 24.0!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
         Me.Six.ForeColor = System.Drawing.Color.White
         Me.Six.Location = New System.Drawing.Point(128, 129)
         Me.Six.Name = "Six"
@@ -200,7 +200,7 @@ Partial Class Main
         'Divide
         '
         Me.Divide.BackColor = System.Drawing.Color.Gainsboro
-        Me.Divide.Font = New System.Drawing.Font("MS PGothic", 21.75!, System.Drawing.FontStyle.Bold)
+        Me.Divide.Font = New System.Drawing.Font("Noto Sans Armenian", 21.75!, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
         Me.Divide.ForeColor = System.Drawing.Color.Black
         Me.Divide.Location = New System.Drawing.Point(188, 129)
         Me.Divide.Name = "Divide"
@@ -214,7 +214,7 @@ Partial Class Main
         'Seven
         '
         Me.Seven.BackColor = System.Drawing.Color.Black
-        Me.Seven.Font = New System.Drawing.Font("MS PGothic", 27.75!)
+        Me.Seven.Font = New System.Drawing.Font("Noto Sans Armenian", 24.0!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
         Me.Seven.ForeColor = System.Drawing.Color.White
         Me.Seven.Location = New System.Drawing.Point(8, 69)
         Me.Seven.Name = "Seven"
@@ -228,7 +228,7 @@ Partial Class Main
         'Eight
         '
         Me.Eight.BackColor = System.Drawing.Color.Black
-        Me.Eight.Font = New System.Drawing.Font("MS PGothic", 27.75!)
+        Me.Eight.Font = New System.Drawing.Font("Noto Sans Armenian", 24.0!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
         Me.Eight.ForeColor = System.Drawing.Color.White
         Me.Eight.Location = New System.Drawing.Point(68, 69)
         Me.Eight.Name = "Eight"
@@ -242,7 +242,7 @@ Partial Class Main
         'Nine
         '
         Me.Nine.BackColor = System.Drawing.Color.Black
-        Me.Nine.Font = New System.Drawing.Font("MS PGothic", 27.75!)
+        Me.Nine.Font = New System.Drawing.Font("Noto Sans Armenian", 24.0!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
         Me.Nine.ForeColor = System.Drawing.Color.White
         Me.Nine.Location = New System.Drawing.Point(128, 69)
         Me.Nine.Name = "Nine"
@@ -256,7 +256,7 @@ Partial Class Main
         'Multiply
         '
         Me.Multiply.BackColor = System.Drawing.Color.Gainsboro
-        Me.Multiply.Font = New System.Drawing.Font("MS PGothic", 21.75!, System.Drawing.FontStyle.Bold)
+        Me.Multiply.Font = New System.Drawing.Font("Noto Sans Armenian", 21.75!, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
         Me.Multiply.ForeColor = System.Drawing.Color.Black
         Me.Multiply.Location = New System.Drawing.Point(188, 69)
         Me.Multiply.Name = "Multiply"
@@ -264,7 +264,7 @@ Partial Class Main
         Me.Multiply.Size = New System.Drawing.Size(54, 54)
         Me.Multiply.TabIndex = 15
         Me.Multiply.Tag = "Function"
-        Me.Multiply.Text = "*"
+        Me.Multiply.Text = "x"
         Me.Multiply.UseVisualStyleBackColor = False
         '
         'DisplayTable
@@ -287,7 +287,7 @@ Partial Class Main
         Me.Display.AutoSize = True
         Me.Display.BackColor = System.Drawing.Color.Black
         Me.Display.Dock = System.Windows.Forms.DockStyle.Fill
-        Me.Display.Font = New System.Drawing.Font("MS PGothic", 24.0!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        Me.Display.Font = New System.Drawing.Font("Noto Sans Armenian", 24.0!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
         Me.Display.ForeColor = System.Drawing.Color.White
         Me.Display.Location = New System.Drawing.Point(6, 6)
         Me.Display.Margin = New System.Windows.Forms.Padding(6, 6, 6, 0)

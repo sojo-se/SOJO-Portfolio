@@ -29,7 +29,7 @@ fun CalculatorButton(
     modifier: Modifier = Modifier,
     backgroundColor: Color = Color.Cyan,
     textColor: Color = Color.Black,
-    font: FontFamily = FontFamily(Font(R.font.ms_pgothic_regular)),
+    font: FontFamily = FontFamily(Font(R.font.noto_sans_jp_regular)),
     fontSize: TextUnit = 16.sp,
     fontWeight: FontWeight = FontWeight.Normal,
     shapeSize: Dp = 8.dp,

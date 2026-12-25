@@ -524,7 +524,7 @@ Public Class Main
     ' ========= Display Output =========
     Private Sub DisplayOutput(Optional ByVal output As String = "0")
         ' Display the output
-        Display.Text = output
+        Display.Text = output.Replace("-", "–")
 
         ' Unfocus the keys
         Display.Select()
